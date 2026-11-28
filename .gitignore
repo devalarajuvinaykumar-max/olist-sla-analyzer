@@ -1,0 +1,19 @@
+# Ignore local Python virtual environment (rebuilt via requirements.txt)
+.venv/
+
+# Ignore raw Kaggle CSVs (too large for Git; users download from Kaggle)
+data/raw/*.csv
+
+# Ignore generated outputs inside data/processed/ while keeping .gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Ignore Python bytecode caches and pytest cache artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ignore local environment secrets and Windows/macOS metadata files
+.env
+Thumbs.db
+.DS_Store
